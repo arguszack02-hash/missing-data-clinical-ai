@@ -2,7 +2,7 @@
 
 Supplementary material for:
 
-> Z. Janah, A. Abou El Kalam, W. Aabass. *Trustworthy Handling of Missing Data in Clinical AI:
+> Z. Janah, A. Abou El Kalam, W. Abbass. *Trustworthy Handling of Missing Data in Clinical AI:
 > From Multiple Imputation to Uncertainty-Aware Deep Learning.* PAUL 2026 (Springer CCIS).
 
 Code is released under the MIT licence (`LICENSE`); tables and documentation under CC BY 4.0.
