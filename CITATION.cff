@@ -4,11 +4,14 @@ title: "Trustworthy Handling of Missing Data in Clinical AI — supplementary ma
 authors:
   - family-names: Janah
     given-names: Zakaria
+    orcid: "https://orcid.org/0009-0009-9251-3965"
     affiliation: "Cadi Ayyad University, UCA - ENSA Marrakech, Laboratory for Intelligent and Sustainable Technologies (LaRTID), Marrakesh, Morocco"
   - family-names: Abou El Kalam
     given-names: Anas
+    orcid: "https://orcid.org/0000-0001-7714-4801"
     affiliation: "Cadi Ayyad University, UCA - ENSA Marrakech, Laboratory for Intelligent and Sustainable Technologies (LaRTID), Marrakesh, Morocco"
-  - family-names: Aabass
+  - family-names: Abbass
     given-names: Wissam
+    orcid: "https://orcid.org/0000-0001-5370-7470"
     affiliation: "Cadi Ayyad University, UCA - ENSA Marrakech, Laboratory for Intelligent and Sustainable Technologies (LaRTID), Marrakesh, Morocco"
 license: MIT
